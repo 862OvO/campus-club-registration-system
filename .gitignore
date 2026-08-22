@@ -1,0 +1,57 @@
+target/
+logs/
+*.log
+src/main/resources/db.properties
+db.properties
+.env
+.env.*
+!.env.example
+.mvn/wrapper/apache-maven-*/
+.mvn/wrapper/apache-maven-*.zip
+.mvn/wrapper/apache-maven-*.tar.gz
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Windows ###
+Thumbs.db
+Desktop.ini
+
+### Office temporary files ###
+~$*
+
+### Local course materials and legacy captures ###
+大作业文档初稿.md
+运行截图/
