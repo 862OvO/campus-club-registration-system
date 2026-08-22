@@ -159,4 +159,4 @@ java -jar target/campus-club-registration-system-1.0.0-all.jar
 
 ## 作者
 
-洪彬斌｜数据科学与大数据技术
+862OvO｜数据科学与大数据技术
